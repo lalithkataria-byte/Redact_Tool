@@ -1,0 +1,9 @@
+pymupdf==1.24.1
+python-docx==1.1.0
+openpyxl==3.1.2
+pytesseract==0.3.10
+spacy==3.7.4
+opencv-python-headless==4.9.0.80
+customtkinter==5.2.2
+pillow==10.2.0
+python-magic-bin==0.4.14; sys_platform == 'win32'
